@@ -1,0 +1,76 @@
+{
+ "titulo": "Presentes de Natal em promoção",
+ "atualizado": "2026-12-07",
+ "produtos": [
+  {
+   "categoria": "perfume",
+   "nome": "Fakhar Black",
+   "descricao": "Perfume árabe Lattafa, 100 ml",
+   "link": "https://meli.la/1zTrAtM",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_948431-MLB113906318145_062026-O-perfume-arabe-masculino-fakhar-black-lattafa-edp-100ml.webp"
+  },
+  {
+   "categoria": "perfume",
+   "nome": "Club de Nuit Intense",
+   "descricao": "Perfume Armaf, 105 ml",
+   "link": "https://meli.la/1C5MFYq",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_863486-MLB114945658162_082026-O-perfume-club-de-nuit-intense-da-armaf-edt-105ml-masculino.webp"
+  },
+  {
+   "categoria": "perfume",
+   "nome": "The Kingdom",
+   "descricao": "Perfume árabe, 100 ml",
+   "link": "https://meli.la/2TFHVwQ",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_907581-MLA123212891503_122026-O.webp"
+  },
+  {
+   "categoria": "perfume",
+   "nome": "Liquid Brun",
+   "descricao": "Perfume árabe com baunilha",
+   "link": "https://meli.la/2bMoqUD",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_791420-MLA121468757706_122026-O.webp"
+  },
+  {
+   "categoria": "perfume",
+   "nome": "Nautica Voyage",
+   "descricao": "Perfume importado fresco, 100 ml",
+   "link": "https://meli.la/1LozoRQ",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_856898-MLA87999531628_072025-O.webp"
+  },
+  {
+   "categoria": "perfume",
+   "nome": "Azzaro Pour Homme",
+   "descricao": "Perfume importado clássico, 100 ml",
+   "link": "https://meli.la/2zF11kx",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_672129-MLA105598422580_012026-O.webp"
+  },
+  {
+   "categoria": "roupa",
+   "nome": "Camiseta básica Ogochi",
+   "descricao": "Slim, gola redonda",
+   "link": "https://meli.la/1VBvc9m",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_737443-MLB117928540270_102026-O-camiseta-basica-ogochi-masculina-slim-lisa-gola-redonda.webp"
+  },
+  {
+   "categoria": "roupa",
+   "nome": "Suéter meio zíper",
+   "descricao": "Tricô estilo old money",
+   "link": "https://meli.la/2bHVp6K",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_913897-MLB113059647143_062026-O-sueter-masculino-tricot-quarter-ziper-cotton-leve-elegante.webp"
+  },
+  {
+   "categoria": "roupa",
+   "nome": "Kit 2 shorts de linho",
+   "descricao": "Pro verão e pra praia",
+   "link": "https://meli.la/1XMnqfk",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_709696-MLB119266606522_112026-O-kit-2-short-linho-masculino-bermuda-modelo-mauricinho.webp"
+  },
+  {
+   "categoria": "acessorio",
+   "nome": "Óculos redondo Fortuna",
+   "descricao": "Estilo old money",
+   "link": "https://meli.la/2N1uGsc",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_642392-MLB117955124166_102026-O-oculos-de-sol-redondo-masculino-feminino-fortuna-old-money.webp"
+  }
+ ]
+}
